@@ -1,6 +1,6 @@
 **Information**
 
-# List of features Wuthering Waves Software
+# List of features Wuthering Waves Cheetos
 
 
 **Player**
@@ -16,6 +16,7 @@
 - Player Speed
 - Kill Aura ( Damage Overtime To Enemy )
 - Kill Aura 2 ( Instant Death Enemy )
+- Super Power ( Become a Whale )
 
 **World**
 - World Speed
@@ -40,3 +41,7 @@
 **MISC**
 - Unlock FPS
 - Plot Skip
+
+*Known Issue : *
+- There is problem after relog ( reactive used cheat crash),, will figure it out.
+- Resize windows while in game.
