@@ -1,7 +1,7 @@
 **Information**
 
-# List of features Wuthering Waves Cheetos
-
+# List of features Wuthering Waves
+**Information**
 
 **Player**
 - Multi Hits
@@ -16,7 +16,15 @@
 - Player Speed
 - Kill Aura ( Damage Overtime To Enemy )
 - Kill Aura 2 ( Instant Death Enemy )
-- Super Power ( Become a Whale )
+- Auto Dodge
+
+**Player Buff**
+- Add Resonance Chain 6 Menu
+- Add Super Buff ( Like Super Power Before )
+- Add Normal Buff ( Decent Buff )
+- Add 50% Coin and Material Buff
+- Add Recovery HP
+- Weapon Signature R5 Buff ( For Certain Char For Now )
 
 **World**
 - World Speed
@@ -29,6 +37,7 @@
 - Auto Absorb
 
 **Teleport**
+- Quest Teleport
 - Teleport Json File Loader ( With Delay for Auto Teleport and Hotkey for manual Teleport )
 
 **ESP**
@@ -41,6 +50,10 @@
 **MISC**
 - Unlock FPS
 - Plot Skip
+- Auto Plot Skip
+- Set UID
+- Fly (No Clip)
+
 
 *Known Issue : *
 - There is problem after relog ( reactive used cheat crash),, will figure it out.
