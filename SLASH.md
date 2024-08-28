@@ -1,4 +1,4 @@
-# https://cdn.discordapp.com/emojis/1267050067437813850.webp?size=48&quality=lossless&name=slash List of features Wuthering Waves Cheetos
+#![SLASH](https://github.com/user-attachments/assets/717baf5a-65c1-4808-b80d-5d9e6f734acf)List of features Wuthering Waves Cheetos
 
 
 **Player**
