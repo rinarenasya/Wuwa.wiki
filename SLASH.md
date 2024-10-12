@@ -1,4 +1,5 @@
-# <:slash:1267050067437813850> List of features Wuthering Waves Cheetos
+![SLASH](https://github.com/user-attachments/assets/b6223874-1e36-4a06-a2bf-0e8f47cacb9f) 
+# List of features Wuthering Waves Cheetos
 
 
 **Player**
