@@ -1,4 +1,4 @@
-### List of features Wuthering Waves SLASH
+# <:slash:1267050067437813850> List of features Wuthering Waves Cheetos
 
 
 **Player**
@@ -15,7 +15,10 @@
 - Kill Aura ( Damage Overtime To Enemy )
 - Kill Aura 2 ( Instant Death Enemy )
 - Auto Dodge
+- Auto Parry
 - Kill Animal
+- Suicide
+- Kill Aura Counter
 
 **Player Buff**
 - Add Resonance Chain 6 Menu
@@ -27,11 +30,34 @@
 - Critical Damage Buff
 - Increase HP Buff
 - Echo Damage Buff
+- Super Def
+- Enemy God Mode
+- God Damage ( Billion Dmg )
+
+**Coop Menu*** ( Other player got the effect too )*
+- No Skill Cooldown
+- God Mode
+- Infinite Ultimate Energy
+- Infinite Special Energy
+- Infinite Stamina
+- Add Resonance Chain 6 Menu
+- Add Super Buff ( Like Super Power Before )
+- Add Normal Buff ( Decent Buff )
+- Add 50% Coin , material , echo rate Buff
+- Add Recovery HP
+- Weapon Signature R5 Buff ( For Certain Char For Now )
+- Echo Damage Buff
+- God Damage
+- Suicide ( Trolling Kill Other Player Except You )
 
 **Dungeon & Farm**
 - Auto Restart Dungeon
 - Teleport Dungeon
 - Farm Tracked Monster
+- Teleport Tracked Map Icon ( Semi Auto Quest )
+- Echo's Auto Merge
+- Auto Challenge Boss
+- Auto Claim Reward Challenge Boss
 
 **World**
 - World Speed
@@ -42,6 +68,7 @@
 - Auto Pick Chest
 - Auto Destroy ( Mining )
 - Auto Absorb
+- Unrestricted All Area
 
 **Teleport**
 - Mark TP
@@ -61,4 +88,9 @@
 - Auto Plot Skip
 - Set UID
 - Fly (No Clip)
+- F.O.V
+- Indicator
 
+
+*Known Issue : *
+**- Sometimes Coop failing to reload the game..**
